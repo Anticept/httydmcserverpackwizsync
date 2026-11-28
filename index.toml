@@ -1660,6 +1660,11 @@ hash = "4acb02c7e590ebb510be417e6269e7f07c7b650cf95080cab0daa3005cc8c919"
 metafile = true
 
 [[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "f7198ef16f4eefbe80ffd1d8ac7c2d323da4e68faf916a8b4b9c3e40f0913b80"
+metafile = true
+
+[[files]]
 file = "mods/mob-ai-tweaks.pw.toml"
 hash = "5f5ccff90d684ecfab805e04d14cbfd45ae7ba35fc6472b7a0a73ae22192bb52"
 metafile = true
