@@ -1,0 +1,13 @@
+name = "All Loot Drops"
+filename = "alllootdrops-1.21.1-4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/n7PBO6pb/versions/EraU7vmZ/alllootdrops-1.21.1-4.1.jar"
+hash-format = "sha512"
+hash = "d731f7838e5ae65d26f49695b13e0d4f5d6b488de9e7e55eda4568889ddb621feb584d76740e3509f645332dcf1ea56d48cec0d4b0c9943eb95659ea4f236860"
+
+[update]
+[update.modrinth]
+mod-id = "n7PBO6pb"
+version = "EraU7vmZ"

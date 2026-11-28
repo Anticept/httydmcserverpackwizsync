@@ -1,0 +1,13 @@
+name = "xCraft: Drop, XP & Furnace Multiplier"
+filename = "xcraft-2.2.0-neoforge+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v8gHddm5/versions/wqQYtxWg/xcraft-2.2.0-neoforge%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "66e16fe7f67b2bb483ddc335b89bb66a4c8b1d97fee7ecb67b07c8decbdcb69e93c0d4452329ab16d76e12ec22cdd2ac5fd8d9e69680adb1900afcb7e08a337c"
+
+[update]
+[update.modrinth]
+mod-id = "v8gHddm5"
+version = "wqQYtxWg"

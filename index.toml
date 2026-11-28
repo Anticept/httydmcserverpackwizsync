@@ -1002,6 +1002,11 @@ hash = "c7fc68946b3f81f8e002024efea49a08b243665637e0c0313e02e399c5366a53"
 metafile = true
 
 [[files]]
+file = "mods/all-loot-drops.pw.toml"
+hash = "24bd04e9b40910ea2cd0415f1fac15651bef2c30cd54e736d32d4b0de773d296"
+metafile = true
+
+[[files]]
 file = "mods/alltheleaks.pw.toml"
 hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
@@ -2060,6 +2065,11 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "62eaf7c193d20dbec89944f6e1401ce64a80d8d704830a988d24c1498d8316e2"
+metafile = true
+
+[[files]]
+file = "mods/xcraft_real.pw.toml"
+hash = "81c2406cfec6e27f32f83dfc73d7f6317052dfece0078bbd3537e1ca028dab15"
 metafile = true
 
 [[files]]
