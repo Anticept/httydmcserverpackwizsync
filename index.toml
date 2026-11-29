@@ -2014,6 +2014,11 @@ hash = "43cc765255a30a23977599ca23c7e2f0c0605634915b5ec74969cb4f7b40d1b6"
 metafile = true
 
 [[files]]
+file = "mods/useful-luck.pw.toml"
+hash = "2a485dea96233287c522796bef0330d332cbad778e2ba8043c477564e466cd64"
+metafile = true
+
+[[files]]
 file = "mods/vanillin.pw.toml"
 hash = "978e2092174bba920c4b80db81ddb08578cdaace57d650b11b19e94de0295a5c"
 metafile = true
