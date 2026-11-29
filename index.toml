@@ -1301,11 +1301,6 @@ hash = "8491436f99726aff4cd90644496679665f910b51822d9aac38401d0c70dfc61a"
 metafile = true
 
 [[files]]
-file = "mods/enchant-limiter.pw.toml"
-hash = "9435a9a4b5d86cae0918ed89df4ed81dc75b646c21c655e7d02ff1d6e4d5206c"
-metafile = true
-
-[[files]]
 file = "mods/ender-chest-persistence.pw.toml"
 hash = "5da29d2178dbf8a09d20c8824225675cccae6f6d9d6d80879d12502b8045e2eb"
 metafile = true
